@@ -1,0 +1,12 @@
+tensorflow==2.17.0
+mediapipe==0.10.14
+opencv-python>=4.10
+numpy==1.26.4
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+openai-whisper>=20231117
+sounddevice>=0.4.6
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
